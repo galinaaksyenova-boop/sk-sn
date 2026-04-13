@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Виросте — сад та город без помилок</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #f4f9f0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+  }
+  .card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 2.5rem 2rem;
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+  }
+  .logo {
+    width: 72px;
+    height: 72px;
+    background: #EAF3DE;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.2rem;
+    font-size: 36px;
+  }
+  h1 { font-size: 26px; font-weight: 700; color: #1F5C2E; margin-bottom: 4px; }
+  .tagline { font-size: 14px; color: #5a7a5a; margin-bottom: 2rem; }
+  .links { display: flex; flex-direction: column; gap: 12px; }
+  a.btn {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 20px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: opacity 0.15s;
+  }
+  a.btn:hover { opacity: 0.85; }
+  .icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .yt1 { background: #FCEBEB; }
+  .yt1 .icon { background: #e8c5c5; }
+  .yt1 span { color: #7a2020; }
+  .yt2 { background: #FAEEDA; }
+  .yt2 .icon { background: #f0d8a8; }
+  .yt2 span { color: #7a4a10; }
+  .yt3 { background: #EAF3DE; }
+  .yt3 .icon { background: #c8e0aa; }
+  .yt3 span { color: #2a5a18; }
+  .ig { background: #FBEAF0; }
+  .ig .icon { background: #f0c0d8; }
+  .ig span { color: #7a2050; }
+  .label { text-align: left; }
+  .label-top { font-size: 11px; opacity: 0.6; display: block; font-weight: 400; }
+  svg { width: 20px; height: 20px; }
+  .footer { margin-top: 2rem; font-size: 12px; color: #aaa; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="logo">🌱</div>
+  <h1>Виросте</h1>
+  <p class="tagline">Сад та город без помилок</p>
+
+  <div class="links">
+
+    <a class="btn yt1" href="https://www.youtube.com/@hatazkrayu" target="_blank">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="#c0392b"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+      </div>
+      <div class="label">
+        <span class="label-top">YouTube</span>
+        <span>Хата з краю</span>
+      </div>
+    </a>
+
+    <a class="btn yt2" href="https://www.youtube.com/@%D0%9C%D0%B0%D0%BD%D1%96%D0%B2%D1%86%D1%96" target="_blank">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="#c0392b"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+      </div>
+      <div class="label">
+        <span class="label-top">YouTube</span>
+        <span>Манівці</span>
+      </div>
+    </a>
+
+    <a class="btn yt3" href="https://www.youtube.com/@-LIVE-qo2ec" target="_blank">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="#c0392b"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+      </div>
+      <div class="label">
+        <span class="label-top">YouTube</span>
+        <span>Live</span>
+      </div>
+    </a>
+
+    <a class="btn ig" href="https://www.instagram.com/hatazkrayu/" target="_blank">
+      <div class="icon">
+        <svg viewBox="0 0 24 24" fill="#c0392b"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8 0 3.2 0 3.6-.1 4.8-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1-3.2 0-3.6 0-4.8-.1-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.3 2.2 12c0-3.2 0-3.6.1-4.8C2.4 3.9 4 2.3 7.2 2.3c1.2-.1 1.6-.1 4.8-.1zm0-2.2C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12c0 3.3 0 3.7.1 4.9.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24c3.3 0 3.7 0 4.9-.1 4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9 0-3.3 0-3.7-.1-4.9C23.7 2.7 21.3.3 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4A6.2 6.2 0 0 0 12 5.8zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.8 1.4 1.4 0 0 0 0-2.8z" fill="#b5005a"/></svg>
+      </div>
+      <div class="label">
+        <span class="label-top">Instagram</span>
+        <span>hatazkrayu</span>
+      </div>
+    </a>
+
+  </div>
+  <p class="footer">Виросте · Сад та город без помилок 🌿</p>
+</div>
+</body>
+</html>
